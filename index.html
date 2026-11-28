@@ -5,58 +5,130 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WakeQuest · 起床挑戰鬧鐘</title>
 <meta name="description" content="WakeQuest 是一款 iPhone 起床挑戰鬧鐘：鬧鐘響了，必須完成挑戰才能關掉。完全免費，不連網路，不收集任何資料。">
+<link rel="canonical" href="https://bjoe0201.github.io/wakequest-site/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#5b36f0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0d0c" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WakeQuest · 起床挑戰鬧鐘">
+<meta property="og:description" content="鬧鐘響了，先過關才能關掉。完全免費，不連網路，不收集任何資料。">
+<meta property="og:image" content="https://bjoe0201.github.io/wakequest-site/icon.png">
+<meta property="og:url" content="https://bjoe0201.github.io/wakequest-site/">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="icon-180.png" alt="" aria-hidden="true">
+      WakeQuest
+    </a>
+    <nav aria-label="主要">
+      <a href="index.html" aria-current="page">首頁</a>
+      <a href="guide.html">使用教學</a>
+      <a href="faq.html">常見問題</a>
+      <a href="privacy.html">隱私權政策</a>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+
 <div class="wrap">
 
-<nav>
-  <a href="index.html" aria-current="page">首頁</a>
-  <a href="guide.html">使用教學</a>
-  <a href="faq.html">常見問題</a>
-  <a href="privacy.html">隱私權政策</a>
-</nav>
+  <header class="hero">
+    <img class="app-icon" src="icon.png" alt="WakeQuest App 圖示">
+    <p><span class="badge">開發中 · 尚未上架</span></p>
+    <h1>鬧鐘響了，<br>先過關才能關掉。</h1>
+    <p class="tagline">WakeQuest 是一款 iPhone 鬧鐘。想靠肌肉記憶把鬧鐘滑掉再睡回去？它會把你叫回來，直到你真的清醒。</p>
+    <div class="hero-links">
+      <a class="btn btn-primary" href="guide.html">看看怎麼用</a>
+      <a class="btn btn-ghost" href="faq.html">常見問題</a>
+    </div>
+  </header>
 
-<header>
-  <p class="eyebrow">iPhone · 起床挑戰鬧鐘</p>
-  <h1>WakeQuest</h1>
-  <p class="lede">鬧鐘響了，先過關才能關掉。</p>
-</header>
+  <section aria-labelledby="why">
+    <h2 id="why">和內建鬧鐘差在哪</h2>
+    <p>一般鬧鐘只要滑一下就沒了，而那一下通常發生在你還沒醒的時候。WakeQuest 把「關掉鬧鐘」換成一個需要動腦的小挑戰 —— 完成之前，它不會真的停。</p>
 
-<h2>這是什麼</h2>
-<p>WakeQuest 是一款 iPhone 鬧鐘 App。它和內建鬧鐘最大的差別是：鬧鐘響起後，必須在 App 內完成一個小挑戰，才能真正把鬧鐘關掉。想靠肌肉記憶把鬧鐘滑掉再睡回去的人，會被系統重新叫起來，直到挑戰完成。</p>
+    <div class="grid">
+      <div class="card">
+        <h3>過關才算起床</h3>
+        <p>挑戰沒完成就把鬧鐘停掉，系統會再把你叫起來，帶回原本的進度。</p>
+      </div>
+      <div class="card">
+        <h3>交給系統排程</h3>
+        <p>鬧鐘由 iOS 的鬧鐘機制負責響鈴，不是靠通知硬撐，不會因為專注模式就靜音。</p>
+      </div>
+      <div class="card">
+        <h3>關掉 App 也沒用</h3>
+        <p>挑戰到一半強制關閉？進度會保留，下次被叫回來從原處繼續。</p>
+      </div>
+    </div>
+  </section>
 
-<div class="card">
-  <ul class="facts">
-    <li>完全免費，沒有內購、沒有訂閱、沒有廣告</li>
-    <li>不需要帳號，也不需要網路連線</li>
-    <li>不收集任何資料，所有紀錄只留在你的裝置上</li>
-    <li>鈴聲與音量一律依照 iOS 的系統設定</li>
-  </ul>
+  <section aria-labelledby="quests">
+    <h2 id="quests">兩種挑戰</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>依序點數字</h3>
+        <p>亂序排列的 1 到 9，照順序點完算一輪。最快上手，適合剛開始用。</p>
+      </div>
+      <div class="card">
+        <h3>翻牌配對</h3>
+        <p>八張牌配成四對算一輪。需要短期記憶，比點數字更能把人叫清醒。</p>
+      </div>
+    </div>
+    <p style="margin-top:1rem">每個鬧鐘可以固定用一種，也可以設成每天隨機，讓自己沒辦法預先背好套路。難度都能調 1 到 5 輪。</p>
+  </section>
+
+  <section aria-labelledby="promise">
+    <h2 id="promise">我們不做的事</h2>
+    <div class="card">
+      <ul class="facts">
+        <li><strong>不收費。</strong>沒有內購、沒有訂閱、沒有廣告，也沒有「進階版」。</li>
+        <li><strong>不連網路。</strong>App 裡沒有任何網路功能，不需要帳號。</li>
+        <li><strong>不收集資料。</strong>鬧鐘設定與起床紀錄都只存在你的手機上，我們看不到。</li>
+        <li><strong>不吵你的系統設定。</strong>鈴聲與音量一律依照 iOS 的設定，App 不會自作主張。</li>
+      </ul>
+    </div>
+    <p style="margin-top:1rem">細節寫在<a href="privacy.html">隱私權政策</a>，那一頁很短，因為真的沒什麼好寫的。</p>
+  </section>
+
+  <section aria-labelledby="req">
+    <h2 id="req">系統需求</h2>
+    <p><strong>iPhone，iOS 26.0 或更新版本。</strong></p>
+    <p>WakeQuest 的鬧鐘完全交由 iOS 的鬧鐘機制排程，這是目前唯一能讓鬧鐘可靠響鈴的做法，而它需要 iOS 26。因此較舊的機型無法安裝 —— 與其出一款可能漏響的鬧鐘，我們選擇不支援舊系統。</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">需要協助</h2>
+    <p>先看<a href="guide.html">使用教學</a>與<a href="faq.html">常見問題</a>，多數問題那裡都有答案。還是沒解決的話，歡迎來信。</p>
+    <div class="card">
+      <p><strong>電子郵件</strong>　<a href="mailto:bjoe0201@gmail.com">bjoe0201@gmail.com</a></p>
+      <p style="color:var(--muted);font-size:.9375rem;margin-top:.5rem">回報問題時，若能一併說明 iPhone 機型、iOS 版本與 App 版本，會更容易重現與修正。</p>
+    </div>
+  </section>
+
 </div>
 
-<h2>兩種挑戰</h2>
-<p><strong>依序點數字</strong> —— 亂序排列的 1 到 9，照順序點完算一輪。最快上手。</p>
-<p><strong>翻牌配對</strong> —— 八張牌配成四對算一輪。需要短期記憶，比點數字更能把人叫清醒。</p>
-<p>每個鬧鐘可以固定用一種，也可以設成每天隨機，讓自己沒辦法預先背好套路。</p>
-
-<h2>系統需求</h2>
-<p>iPhone，iOS 26.0 或更新版本。</p>
-<p>WakeQuest 的鬧鐘完全交由 iOS 的鬧鐘機制排程，這是目前唯一能讓鬧鐘可靠響鈴的做法，而它需要 iOS 26。因此較舊的機型無法安裝 —— 與其出一款可能漏響的鬧鐘，我們選擇不支援舊系統。</p>
-
-<h2>需要協助</h2>
-<p>先看<a href="guide.html">使用教學</a>與<a href="faq.html">常見問題</a>。還是沒解決的話，歡迎來信。</p>
-
-<div class="card">
-  <p>電子郵件：<code>bjoe0201@gmail.com</code></p>
-  <p style="color:var(--muted);font-size:.9375rem">回報問題時，若能一併說明 iPhone 機型、iOS 版本與 App 版本，會更容易重現與修正。</p>
-</div>
+</main>
 
 <footer>
-  <p><a href="guide.html">使用教學</a> · <a href="faq.html">常見問題</a> · <a href="privacy.html">隱私權政策</a></p>
-  <p>WakeQuest 與本網站的內容版權所有。本頁面不使用第三方字型、圖庫素材或追蹤工具，也不設置任何 Cookie。</p>
+  <div class="wrap">
+    <nav aria-label="頁尾">
+      <a href="index.html">首頁</a>
+      <a href="guide.html">使用教學</a>
+      <a href="faq.html">常見問題</a>
+      <a href="privacy.html">隱私權政策</a>
+      <a href="mailto:bjoe0201@gmail.com">聯絡我們</a>
+    </nav>
+    <p class="fine">WakeQuest 與本網站的內容版權所有。本網站為靜態網頁，不使用第三方字型、圖庫素材、分析或追蹤工具，也不設置任何 Cookie。</p>
+  </div>
 </footer>
 
-</div>
 </body>
 </html>
