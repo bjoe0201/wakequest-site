@@ -1,0 +1,108 @@
+/* WakeQuest 對外網站共用樣式。
+   不使用任何第三方字型、圖庫素材或函式庫；只用系統字體。 */
+
+:root {
+  color-scheme: light dark;
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --text: #1c1917;
+  --muted: #6b6560;
+  --line: #e7e2dc;
+  --accent: #6d4aff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e0d0c;
+    --surface: #1a1816;
+    --text: #f5f3f0;
+    --muted: #a09a94;
+    --line: #2e2b28;
+    --accent: #a68cff;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.wrap { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem 5rem; }
+
+/* 導覽 */
+nav {
+  display: flex; flex-wrap: wrap; gap: 1.25rem;
+  padding-bottom: 1.25rem; margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: .9375rem;
+}
+nav a { color: var(--muted); text-decoration: none; }
+nav a:hover { color: var(--text); }
+nav a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+
+/* 標題 */
+.eyebrow {
+  font-size: .8125rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; margin: 0 0 .5rem;
+}
+h1 { font-size: clamp(1.875rem, 6.5vw, 2.5rem); line-height: 1.15; margin: 0 0 .75rem; letter-spacing: -.02em; }
+.lede { font-size: 1.125rem; color: var(--muted); margin: 0; }
+.updated { color: var(--muted); font-size: .9375rem; margin: 0; }
+h2 { font-size: 1.1875rem; margin: 2.75rem 0 .625rem; letter-spacing: -.01em; }
+h3 { font-size: 1rem; margin: 1.75rem 0 .25rem; }
+
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: .375rem; }
+a { color: var(--accent); }
+strong { font-weight: 650; }
+
+header { margin-bottom: 2.5rem; }
+
+/* 卡片 */
+.card {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 14px; padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+}
+.card > :first-child { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+
+/* 重點清單 */
+.facts { list-style: none; padding: 0; margin: 0; }
+.facts li { display: flex; gap: .625rem; align-items: baseline; }
+.facts li::before { content: "·"; color: var(--accent); font-weight: 700; }
+
+/* 編號步驟 */
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 1.5rem 0; }
+.steps > li {
+  counter-increment: step;
+  position: relative;
+  padding-left: 2.75rem;
+  margin-bottom: 1.5rem;
+}
+.steps > li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: .1875rem;
+  width: 1.875rem; height: 1.875rem;
+  display: grid; place-items: center;
+  background: var(--accent); color: #fff;
+  border-radius: 50%; font-size: .875rem; font-weight: 650;
+  line-height: 1;
+}
+.steps > li > strong { display: block; margin-bottom: .125rem; }
+
+code {
+  background: var(--surface); border: 1px solid var(--line);
+  border-radius: 5px; padding: .0625rem .375rem; font-size: .9em;
+}
+
+footer {
+  margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: .875rem;
+}
+footer p { margin: 0 0 .5rem; }
