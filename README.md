@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="icon.png" width="120" alt="WakeQuest App 圖示">
+  <img src="icon.png" width="120" alt="麥擱睏 App 圖示">
 </p>
 
 <h1 align="center">wakequest-site</h1>
 
-<p align="center">WakeQuest 的官方網站：產品介紹、使用教學、常見問題與隱私權政策。</p>
+<p align="center">麥擱睏 的官方網站：產品介紹、使用教學、常見問題與隱私權政策。</p>
 
 <p align="center"><a href="https://bjoe0201.github.io/wakequest-site/">bjoe0201.github.io/wakequest-site</a></p>
 
@@ -22,7 +22,7 @@
 | 首頁 | [`index.html`](index.html) | 產品介紹與 App Store 的**支援網址**。主視覺、和內建鬧鐘的差別、兩種挑戰、不做的事、系統需求、聯絡方式 |
 | 使用教學 | [`guide.html`](guide.html) | 第一次開啟、建立鬧鐘、鬧鐘響的時候、起床紀錄、試玩、實用建議、疑難排解 |
 | 常見問題 | [`faq.html`](faq.html) | 鬧鐘行為、鈴聲與音量、系統與裝置、費用與隱私、其他 |
-| 隱私權政策 | [`privacy.html`](privacy.html) | App Store 的**隱私權政策網址**。WakeQuest 不收集任何資料 |
+| 隱私權政策 | [`privacy.html`](privacy.html) | App Store 的**隱私權政策網址**。麥擱睏 不收集任何資料 |
 | 404 | [`404.html`](404.html) | GitHub Pages 的找不到頁面 |
 | 共用樣式 | [`style.css`](style.css) | 單一樣式檔，深淺色與手機版皆支援；不含任何第三方資源 |
 
@@ -37,7 +37,8 @@ App Store 要求支援網址與隱私權政策網址必須是**任何人都能�
 ## 送審前必辦
 
 - [x] 填入聯絡信箱 —— 2026-11-28 使用者指定使用註冊 Apple 帳號的信箱。
-- [ ] **逐步核對教學與 FAQ**：目前的內容是依照 [`WakeQuest` 的 MVP 計畫](https://github.com/bjoe0201/WakeQuest)所寫的，**App 還沒做出來**。送審前必須拿實際的 App 逐步對照，把與成品不符的敘述改掉 —— 教學寫錯會被使用者抱怨，隱私權政策寫錯則是不實陳述。
+- [x] 2026-11-28 已對照 MVP 的引導、鬧鐘編輯、挑戰、設定、紀錄及外部說明連結修訂文案。
+- [ ] 取得 iOS 26 以上實機後，再核對系統響鈴、鎖定畫面入口及重響的說明。
 - [ ] **上架後拿掉「開發中 · 尚未上架」**：首頁主視覺的徽章與 FAQ 的「什麼時候可以下載？」都要更新，並補上 App Store 連結。
 - [ ] **補上實際畫面截圖**：目前全站沒有任何 App 畫面，有了之後教學會好懂很多。
 
