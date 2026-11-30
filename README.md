@@ -34,13 +34,11 @@ App Store 要求支援網址與隱私權政策網址必須是**任何人都能�
 
 **WakeQuest 的程式碼倉庫維持 private**，不因為送審而公開任何原始碼。這裡只有靜態網頁。
 
-## 送審前必辦
+## Apple 審查使用的公開網址
 
-- [x] 填入聯絡信箱 —— 2026-11-28 使用者指定使用註冊 Apple 帳號的信箱。
-- [x] 2026-11-28 已對照 MVP 的引導、鬧鐘編輯、挑戰、設定、紀錄及外部說明連結修訂文案。
-- [ ] 取得 iOS 26 以上實機後，再核對系統響鈴、鎖定畫面入口及重響的說明。
-- [ ] **上架後拿掉「開發中 · 尚未上架」**：首頁主視覺的徽章與 FAQ 的「什麼時候可以下載？」都要更新，並補上 App Store 連結。
-- [ ] **補上實際畫面截圖**：目前全站沒有任何 App 畫面，有了之後教學會好懂很多。
+- [支援首頁](https://bjoe0201.github.io/wakequest-site/)提供台灣商店下載、裝置需求和聯絡方式。
+- [手錶教學](https://bjoe0201.github.io/wakequest-site/guide.html#watch-h)與[常見問題](https://bjoe0201.github.io/wakequest-site/faq.html)說明單輪挑戰、通知權限及未完成時的重響時機。
+- [隱私權政策](https://bjoe0201.github.io/wakequest-site/privacy.html)說明裝置間的配對傳輸、儲存與通知權限。
 
 ## 規則
 
