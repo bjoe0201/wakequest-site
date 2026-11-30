@@ -195,6 +195,11 @@ strong { font-weight: 650; }
 }
 .steps > li > strong { display: block; margin-bottom: .125rem; }
 
+.watch-examples { display: flex; flex-wrap: wrap; gap: 1rem; }
+.watch-examples figure { margin: 0; }
+.watch-examples img { display: block; }
+.watch-examples figcaption { margin-top: .375rem; color: var(--muted); }
+
 /* 問答 */
 .qa { border-top: 1px solid var(--line); padding-top: 1.25rem; margin-top: 1.25rem; }
 .qa:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }

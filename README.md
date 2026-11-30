@@ -10,6 +10,21 @@
 
 ---
 
+## Apple Watch 起床挑戰
+
+麥擱睏 1.1.0 支援在配對的 Apple Watch 完成單輪挑戰。需要 iOS 26 或以上的 iPhone，以及 watchOS 26 或以上的手錶。使用 1.0.0 時，請在 iPhone 完成挑戰。
+
+1. 在 iPhone 建立鬧鐘，開啟「關閉前必須完成挑戰」，選「依序點數字」或「翻牌配對」，輪數設為一輪。
+2. 鬧鐘響時按「停止」，手動打開手錶上的麥擱睏。依序點完 1 到 9，或翻開八張牌找齊四對。
+3. 手錶顯示「鬧鐘已關閉」後，可到 iPhone 查看起床紀錄。如果畫面顯示等待手機確認，恢復配對連線後點「重送結果」。兩輪以上的挑戰請在 iPhone 完成。
+
+<p>
+  <img src="images/apple-watch/01-numbers.png" width="156" alt="Apple Watch 數字挑戰，提示點 3">
+  <img src="images/apple-watch/02-cards.png" width="156" alt="Apple Watch 翻牌挑戰，已配成一對">
+</p>
+
+翻牌時即使已允許通知，仍可能聽不到提示音。未完成就按錶冠離開，手機與手錶可能隔一段時間才再次響鈴。[Apple Watch 使用教學與聲音設定](https://bjoe0201.github.io/wakequest-site/guide.html#watch-h)
+
 這個網站有兩個讀者，兩邊都要照顧到：
 
 - **一般使用者** —— 想知道這是什麼 App、怎麼用、出問題怎麼辦。
